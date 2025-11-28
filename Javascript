@@ -1,0 +1,33 @@
+// Programa para calcular médias escolares
+
+let notas = [];
+
+// Receber as 8 notas
+for (let i = 0; i < 8; i++) {
+  let nota = parseFloat(prompt(`Digite a nota ${i + 1}:`));
+  notas.push(nota);
+}
+
+// Cálculo das médias bimestrais
+let bimestre1 = (notas[0] + notas[1]) / 2;
+let bimestre2 = (notas[2] + notas[3]) / 2;
+let bimestre3 = (notas[4] + notas[5]) / 2;
+let bimestre4 = (notas[6] + notas[7]) / 2;
+
+// Cálculo das médias semestrais
+let semestre1 = (bimestre1 + bimestre2) / 2;
+let semestre2 = (bimestre3 + bimestre4) / 2;
+
+// Média final
+let mediaFinal = (semestre1 + semestre2) / 2;
+
+// Mostrar tudo na tela
+console.log(`1º Bimestre: ${bimestre1.toFixed(1)}`);
+console.log(`2º Bimestre: ${bimestre2.toFixed(1)}`);
+console.log(`1º Semestre: ${semestre1.toFixed(1)}`);
+console.log("------------------------");
+console.log(`3º Bimestre: ${bimestre3.toFixed(1)}`);
+console.log(`4º Bimestre: ${bimestre4.toFixed(1)}`);
+console.log(`2º Semestre: ${semestre2.toFixed(1)}`);
+console.log("---------------");
+console.log(`Média Final: ${mediaFinal.toFixed(1)}`);
